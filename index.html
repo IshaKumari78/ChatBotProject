@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Nova Chat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="profile">
+      <div class="avatar">🤖</div>
+      <div>
+        <div class="name">Nova ✨</div>
+        <div class="status">Online • Ready to chat</div>
+      </div>
+    </div>
+    <div class="trash">🗑️</div>
+  </div>
+
+  <!-- CHAT AREA -->
+  <div id="chat" class="chat">
+
+    <!-- INTRO -->
+    <div class="intro">
+      <div class="intro-icon">💬</div>
+      <h2>Hi, I'm Nova! 👋</h2>
+      <p>
+        I'm here to chat, listen, and remember what matters to you.
+        Tell me about yourself — I'd love to get to know you!
+      </p>
+
+      <div class="suggestions">
+        <button onclick="quickSend('Tell me about yourself')">Tell me about yourself</button>
+        <button onclick="quickSend(`I'm feeling stressed today`)">I'm feeling stressed today</button>
+        <button onclick="quickSend('What are your hobbies?')">What are your hobbies?</button>
+        <button onclick="quickSend(`Let's play a game`)">Let's play a game</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- INPUT -->
+  <div class="input-box">
+    <input id="input" placeholder="Type your message..." />
+    <button onclick="send()">➤</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
